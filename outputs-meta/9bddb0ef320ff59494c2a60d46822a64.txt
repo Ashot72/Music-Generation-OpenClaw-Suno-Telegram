@@ -1,0 +1,24 @@
+Title: Rise Up Tonight
+
+Prompt:
+[Intro: Atmospheric guitar with soft drums]
+[Verse 1: Female Vocals] (Emotional and clear) Walking down this lonely road, searching for a light to hold, every step a story told, in the silence, brave and bold.
+[Chorus: Female Vocals] (Powerful and soaring) Rise up, break the chains that bind, feel the fire ignite inside, melodic echoes in the night, shining through till morning light.
+[Verse 2: Female Vocals] (Dynamic and heartfelt) Shadows fall but I won't hide, with every beat, I fight the tide, dreams alive, they won't subside, in my heart, the truth resides.
+[Chorus: Female Vocals] (Powerful and soaring) Rise up, break the chains that bind, feel the fire ignite inside, melodic echoes in the night, shining through till morning light.
+[Bridge: Female Vocals] (Intense, building energy) Let the music take control, healing every broken soul, in this sound, we find our way, stronger with each passing day.
+[Chorus: Female Vocals] (Final, anthemic) Rise up, break the chains that bind, feel the fire ignite inside, melodic echoes in the night, shining through till morning light.
+[Outro: Soft guitar fading out]
+
+Model: V5
+
+Style: melodic rock, female vocals, electric guitar driven, powerful drums, anthemic and emotional
+
+Negative tags: cheesy, overly slow, country
+
+Weights:
+  audioWeight: 0.7
+  styleWeight: 0.8
+  weirdnessConstraint: 0.3
+
+Vocal / Duet: female only

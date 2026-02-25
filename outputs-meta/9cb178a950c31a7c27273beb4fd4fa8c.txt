@@ -1,0 +1,30 @@
+Title: Sunny Day Reggae Love
+
+Prompt:
+[Intro: Bright and cheerful] Feel the sun on our skin, waves dancing in the breeze
+[Verse 1: Male Vocals] Walking down the shoreline, sand beneath my feet
+Golden rays are shining, life feels so sweet
+[Verse 2: Female Vocals] Coconut drinks in hand, laughter fills the air
+With you beside me, nothing can compare
+[Chorus: Duet Harmonies] Sunny day, beach waves play, we’re living the reggae way
+Underneath the sky so blue, my heart beats just for you
+[Verse 3: Male Vocals] Gentle ocean whispers, secrets of the sea
+Every moment with you is where I wanna be
+[Verse 4: Female Vocals] Breeze is soft and warm, colors all around
+In this paradise we’ve found, joy and love abound
+[Chorus: Duet Harmonies] Sunny day, beach waves play, we’re living the reggae way
+Underneath the sky so blue, my heart beats just for you
+[Outro: Relaxed and happy] Let the rhythm take us higher, in the sun’s golden fire
+
+Model: V5
+
+Style: reggae, upbeat, tropical, melodic duet with rhythmic guitar, bass, drums, and light percussion
+
+Negative tags: (none)
+
+Weights:
+  audioWeight: 0.7
+  styleWeight: 0.8
+  weirdnessConstraint: 0.3
+
+Vocal / Duet: duet (male + female)

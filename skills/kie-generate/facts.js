@@ -1,0 +1,38 @@
+const MUSIC_FACTS = [
+  "The average pop song is about 3–4 minutes long. 🎵",
+  "The Beatles' 'Yesterday' is one of the most covered songs in history. 🎸",
+  "Music can reduce stress and improve mood—science says so! 🧠",
+  "The world's longest concert lasted over 639 hours. 🎹",
+  "Bass frequencies travel further than treble—that's why you feel the bass at concerts. 🔊",
+  "Mozart wrote over 600 pieces in his short life. 🎻",
+  "The most common key in pop music is C major. 🎼",
+  "Vinyl sales have been rising every year since 2006. 💿",
+  "The human brain can recognize a song in about 0.4 seconds. ⚡",
+  "The first music streaming service launched in 1999. 📻",
+  "A typical song has 2–4 verses and a repeating chorus. 📝",
+  "The guitar has 6 strings, but the standard tuning is E-A-D-G-B-E. 🎸",
+  "The piano has 88 keys—52 white and 36 black. 🎹",
+  "'Happy Birthday' was under copyright until 2016. 🎂",
+  "The first commercial CD was ABBA's The Visitors (1982). 💿",
+  "A full orchestra typically has 70–100 musicians. 🎻",
+  "The average human voice spans about 3 octaves. 🎤",
+  "Reggae's 'one drop' beat emphasizes the 3rd beat of the bar. 🎵",
+  "The theremin is played without touching the instrument. 🎛️",
+  "Beethoven wrote his 9th Symphony after going deaf. 🎼",
+  "The 'amen break' from a 1969 soul track has been sampled thousands of times. 🥁",
+  "Most hit songs are in 4/4 time. 🎵",
+  "The oldest known musical instrument is a 40,000-year-old flute. 🦴",
+  "A capella means 'in the chapel style'—singing without instruments. 🎤",
+  "The pentatonic scale has 5 notes and appears in many cultures. 🎵",
+  "Auto-Tune was first used on Cher's 'Believe' (1998). 🎚️",
+  "The Hammond organ was originally designed for churches. 🎹",
+  "A vinyl record spins at 33⅓ or 45 RPM. 💿",
+  "The human ear can hear roughly 20 Hz to 20 kHz. 👂",
+  "'Stairway to Heaven' was never released as a single. 🎸",
+  "The metronome was invented in 1815. ⏱️",
+  "A standard drum kit typically has 5–7 pieces plus cymbals. 🥁",
+];
+
+export function getMusicFact() {
+  return MUSIC_FACTS[Math.floor(Math.random() * MUSIC_FACTS.length)];
+}
